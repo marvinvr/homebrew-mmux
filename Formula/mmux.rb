@@ -3,14 +3,14 @@
 class Mmux < Formula
   desc "Persistent, per-directory terminal multiplexer for AI agents and dev processes"
   homepage "https://github.com/marvinvr/mmux"
-  version "0.13.20"
+  version "0.13.22"
   license "GPL-3.0-or-later"
 
   # Default path: build from source. Used as a fallback on platforms we don't ship a
   # prebuilt binary for (e.g. Linux arm64). The on_* blocks below override url/sha256
   # with a prebuilt binary on the platforms we do build.
-  url "https://github.com/marvinvr/mmux/archive/refs/tags/v0.13.20.tar.gz"
-  sha256 "22c308c846ace8884627d459a532e2d84038d780bfd374602e70dcf10008127b"
+  url "https://github.com/marvinvr/mmux/archive/refs/tags/v0.13.22.tar.gz"
+  sha256 "b9f5ba39205547269b06d27949d72e5f206903f33d499803dda55fda647bb8af"
   head "https://github.com/marvinvr/mmux.git", branch: "main"
 
   # mmux runs inside a per-directory tmux session; it won't start without it.
@@ -18,8 +18,8 @@ class Mmux < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/marvinvr/mmux/releases/download/v0.13.20/mmux-aarch64-apple-darwin.tar.gz"
-      sha256 "38bbd63138189f1317333f28bdd642f9dd3f71b18d917dd6aac3064260c267da"
+      url "https://github.com/marvinvr/mmux/releases/download/v0.13.22/mmux-aarch64-apple-darwin.tar.gz"
+      sha256 "9eb95931017591130c539a0a542ad0047ba8e89a8e6fdffbffac2c7eafa87b8b"
     end
     on_intel do
       # Intel Macs are EOL — no prebuilt binary. Build from the source url above.
